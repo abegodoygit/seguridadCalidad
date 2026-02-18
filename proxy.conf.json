@@ -1,0 +1,8 @@
+{
+    "/sso2": {
+      "target": "https://desarrollo.oefa.gob.pe",
+      "secure": false,
+      "changeOrigin": true
+    }
+  }
+  

@@ -1,0 +1,20 @@
+# Ignorar node_modules
+node_modules
+
+# Ignorar archivos de configuración locales
+*.env
+*.local
+
+# Ignorar archivos de log
+*.log
+
+# Ignorar archivos de configuración y metadatos innecesarios
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+
+# Ignorar carpetas de construcción locales
+#dist
+coverage
+tmp

@@ -1,0 +1,14 @@
+.footer-content {
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+  
+    a {
+        color: var(--primary-color);
+        text-decoration: none;
+  
+        &:hover {
+            color: #a00;
+        }
+    }
+  }

@@ -1,0 +1,30 @@
+<div class="sidebar-container" [ngClass]="{ collapsed: isCollapsed }">
+  <div class="sidebar-logo-content p-d-flex p-ai-center p-jc-center">
+    <img src="assets/images/logo-blanco.png" alt="logo" class="logo-img" />
+  </div>
+
+  <ul class="menu">
+    <li *ngFor="let item of menuItems" (click)="toggleMenu(item)" class="menu-item-wrapper"
+      [ngClass]="{ 'active-menu': item.isOpen }" [pTooltip]="!isCollapsed ? item.label : ''" tooltipPosition="right">
+      <div class="menu-item d-flex align-items-center mt-1 mb-1">
+        <i [class]="item.icon" class="menu-icon" style="font-size: 18px"></i>
+        <span *ngIf="!isCollapsed">{{ item.label }}</span>
+        <i *ngIf="item.items" class="pi pi-chevron-down submenu-toggle ml-auto"></i>
+      </div>
+
+      <!-- Submenú -->
+      <ul [ngClass]="{ 'submenu-open': item.isOpen, collapsed: isCollapsed }" class="submenu">
+        <li *ngFor="let subItem of item.items" (click)="navigate(subItem)" class="submenu-item-wrapper"
+          [ngClass]="{ 'active-submenu': subItem.routerLink === activeSubmenu }"
+          [pTooltip]="isCollapsed ? subItem.label : ''" tooltipPosition="right">
+          <div class="submenu-item d-flex align-items-center">
+            <i [class]="subItem.icon" class="submenu-icon"></i>
+            <span *ngIf="!isCollapsed">{{ subItem.label }}</span>
+            <i *ngIf="isCollapsed" class="pi pi-angle-right submenu-collapsed-icon"></i>
+          </div>
+        </li>
+      </ul>
+    </li>
+  </ul>
+
+</div>

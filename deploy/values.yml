@@ -1,0 +1,173 @@
+#######################################################
+#
+# Referencia:
+#   https://wiki.oefa.gob.pe/books/cicd-configuracion-de-pipeline/page/configuracion-de-archivo-deployvaluesyml
+#
+#######################################################
+
+# Nombre del espacio de trabajo (namespace) sobre kubernetes donde se desplegará el microservicio.
+namespace: sifa
+# Nombre de los objetos a desplegar.
+name: frontend-seguridad
+# Versión (tag) del microservicio a desplegar. Valor por defecto "latest".
+version: 10.5.0
+
+# Configuración del Ingress (https://kubernetes.io/docs/concepts/services-networking/service/)
+ingress:
+  enabled: true
+  # URL donde irá desplegada la aplicación.
+  url: calidad.oefa.gob.pe
+  # Path o contexto donde se expondrá la aplicación, por ejemplo "/my/app".
+  path: /sifa/frontend/seguridad
+  # Habilitar o deshabilitar la reescritura de path hacia "/", es decir que se elimine el path en la petición antes de enviarla a los pods (true|false).
+  rewrite:
+    enabled: true
+  # Habilitar o deshabilitar PathPrefixStrip (true|false).
+  PathPrefixStrip:
+    enabled: false
+
+# Configuración de Deployment
+deployment:
+  # Puerto en el cual escucha el pod. Por defecto será 8080.
+  port:
+  # Protocolo del puerto en el cual escucha el pod (TCP|UDP). Por defecto será TCP.
+  protocol:
+  # Modo de uso del secret (envFrom | volume) por defecto envFrom.
+  secrets:
+    type: envFrom
+    # Si es tipo "volume" configurar lo siguiente.
+    #name:
+    #readOnly: True
+    #mountPath:
+  configmap:
+    type: envFrom
+    # Si es tipo "volume" configurar lo siguiente.
+    #name:
+    #readOnly: True
+    #mountPath:
+    #defaultMode:
+
+# Configuración del PersistentVolumeClaim https://kubernetes.io/docs/user-guide/persistent-volumes/
+PersistentVolumeClaim:
+  enabled: false
+  #accessModes:
+  #  - ReadWriteOnce
+  #size: {}
+  #path: {}
+
+# Creación de Secrets (https://kubernetes.io/es/docs/concepts/configuration/secret/)
+secrets:
+  enabled: True
+  URL_SEG_BACK: 'https://{{.Values.ingress.url}}/sifa/backend/seguridad'
+  TOKEN_API_CAPTCHA: '6LfyL2ssssssssdddddd-W_uR_aHEB'
+  FED_REPORTES: 'https://{{.Values.ingress.url}}/sifa/frontend/reportes/remoteEntry.json'
+  FED_GESTION_EFA: 'https://{{.Values.ingress.url}}/sifa/frontend/gestion-efas/remoteEntry.json'
+  FED_SOLICITUD_INFORMACION: 'https://{{.Values.ingress.url}}/sifa/frontend/solicitud-informacion/remoteEntry.json'
+  FED_PROBLEMAS_AMBIENTALES: 'https://{{.Values.ingress.url}}/sifa/frontend/problemas-ambientales/remoteEntry.json'
+  FED_ADMINISTRADOS: 'https://{{.Values.ingress.url}}/sifa/frontend/administrados-uf/remoteEntry.json'
+  FED_EXPLOTACION_INFORMACION: 'https://{{.Values.ingress.url}}/sifa/frontend/explotacion-informacion/remoteEntry.json'
+  FED_MANTENIMIENTO: 'https://{{.Values.ingress.url}}/sifa/frontend/maestros/remoteEntry.json'
+  FED_ADMINISTRADOS_INTERNO: 'https://{{.Values.ingress.url}}/sifa/frontend/administrados-uf-interno/remoteEntry.json'
+
+
+# Si es necesario usar uno o varios secrets externos (se puede configurar hasta 3 secrets externos)
+externalsecret1: ""
+externalsecret2: ""
+externalsecret3: ""
+
+# Creación de configmap (https://kubernetes.io/es/docs/concepts/configuration/configmap/)
+configmap:
+  enabled: false
+
+# --
+# Configuraciones avanzadas
+# --
+
+# Configuración de reserva y límites de recursos de los pods (https://kubernetes.io/es/docs/concepts/configuration/manage-resources-containers/)
+resources:
+  requests:
+    enabled: false
+    # Memoria reservada por cada pod expresado en megabytes (Mi), por ejemplo 100 Megabytes sería "100Mi".
+    memory:
+    # CPU reservado por cada pod en expresado microcores (m), por ejemplo un cuarto de core sería "250m", un core completo sería "1000m", etc.
+    cpu:
+  limits:
+    enabled: false
+    # Memoria máxima que puede usar el pod (default resources.requests.memory).
+    memory:
+    # CPU máximo que puede usar el pod (default resources.requests.cpu).
+    cpu:
+
+# Configuración del Horizontal Pod Autoscaling (https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
+hpa:
+  # Habilitar o deshabilitar la creación de hpa (true|false)
+  enabled: false
+  # Mínimo número de pods a levantar.
+  minReplicas:
+  # Máximo número de pods a escalar.
+  maxReplicas:
+  # Porcentaje de utilización del CPU asignado antes de escalar un pod adicional, se sugiere el valor 80.
+  targetCPUUtilizationPercentage:
+  # Porcentaje de memoria del CPU asignado antes de escalar un pod adicional.
+  targetMemoryUtilizationPercentage:
+
+# Configuración de actuator.
+actuatorport:
+  # Habilitar o deshabilitar la creación del puerto adicional para su uso como actuator dentro del deployment.
+  enabled: false
+  # Puerto del actuator.
+  port:
+
+# Configuración de livenessProbe (https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
+livenessProbe:
+  # Habilitar o deshabilitar la creación del livenessProbe.
+  enabled: false
+  #httpGet:
+  #  port:
+  #  path:
+  #  scheme:
+  #failureThreshold:
+  #successThreshold:
+  #periodSeconds:
+  #timeoutSeconds:
+
+# Configuración de readinessProbe (https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
+readinessProbe:
+  enabled: false
+  #httpGet:
+  #  port:
+  #  path:
+  #  scheme:
+  #failureThreshold:
+  #successThreshold:
+  #periodSeconds:
+  #timeoutSeconds:
+
+# Configuración de startupProbe (https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
+startupProbe:
+  enabled: false
+  #httpGet:
+  #  port:
+  #  path:
+  #  scheme:
+  #failureThreshold:
+  #successThreshold:
+  #periodSeconds:
+  #timeoutSeconds:
+
+# Configuración de lifecycle (https://kubernetes.io/docs/tasks/configure-pod-container/attach-handler-lifecycle-event/)
+lifecycle:
+  enabled: false
+  #preStop:
+  #  exec:
+  #    command:
+
+# Configuración del Service Monitor (https://observability.thomasriley.co.uk/prometheus/configuring-prometheus/using-service-monitors/)
+serviceMonitor:
+  enabled: false
+  #path:
+  #interval:
+  #scrapeTimeout:
+  #relabelings: []
+  #metricRelabelings: []
+  #honorLabels: false

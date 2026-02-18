@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/modules/home/inicio/inicio.component.scss"],
+  "sourcesContent": [".bienvenido-container {\r\n    padding: 20px;\r\n    background-color: #f4f4f9;\r\n}\r\n\r\n.header-section {\r\n    display: flex;\r\n    justify-content: flex-start;\r\n    align-items: stretch;\r\n    background-color: var(--primary-color);\r\n    color: white;\r\n    padding: 0 20px;\r\n    border-radius: 8px;\r\n    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);\r\n    overflow: hidden;\r\n}\r\n\r\n.header-content {\r\n    display: flex;\r\n    flex-direction: column;\r\n    text-align: left; \r\n    margin-left: 90px;\r\n    justify-content: center;\r\n}\r\n"],
+  "mappings": ";AAAA,CAAA;AACI,WAAA;AACA,oBAAA;;AAGJ,CAAA;AACI,WAAA;AACA,mBAAA;AACA,eAAA;AACA,oBAAA,IAAA;AACA,SAAA;AACA,WAAA,EAAA;AACA,iBAAA;AACA,cAAA,IAAA,IAAA,IAAA,KAAA,CAAA,EAAA,CAAA,EAAA,CAAA,EAAA;AACA,YAAA;;AAGJ,CAAA;AACI,WAAA;AACA,kBAAA;AACA,cAAA;AACA,eAAA;AACA,mBAAA;;",
+  "names": []
+}

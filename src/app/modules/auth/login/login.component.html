@@ -1,0 +1,77 @@
+<div class="login-page">
+    <div class="header-section">
+        <div class="header-content">
+            <!--<img src="assets/images/logo.png" alt="Logo" class="header-logo">-->
+        </div>
+    </div>
+  
+    <div class="login-form-container">
+        <div class="login-card">
+            <div class="text-center">
+                <img src="assets/images/logo.png" alt="Logo" class="login-logo">
+            </div>
+            <div class="text-center mt-3">
+                <h4 class="font-weight-bold">{{APP_NAME}} - {{APP_VERSION}}</h4>
+            </div>
+            <form [formGroup]="formulario" novalidate class="p-fluid mt-4">
+                <div class="p-field input-container">
+                    <label for="username">Usuario</label>
+                    <input pInputText id="username" formControlName="usuario" placeholder="Ingrese su usuario" />
+                    <div *ngIf="formulario.get('usuario')?.invalid && formulario.get('usuario')?.touched"
+                        class="error-message">
+                        <small *ngIf="formulario.get('usuario')?.errors?.['required']">El campo Usuario es
+                            obligatorio.</small>
+                        <small *ngIf="formulario.get('usuario')?.errors?.['pattern']">Solo se permiten caracteres
+                            alfanuméricos.</small>
+                        <small *ngIf="formulario.get('usuario')?.errors?.['minlength']">El usuario debe tener al menos 5
+                            caracteres.</small>
+                        <small *ngIf="formulario.get('usuario')?.errors?.['maxlength']">El usuario no puede tener más de
+                            50 caracteres.</small>
+                    </div>
+                </div>
+                <div class="p-field input-container position-relative">
+                    <label for="password">Contraseña</label>
+                    <input [type]="mostrarContrasena ? 'text' : 'password'" pInputText id="password"
+                        formControlName="contrasenia" placeholder="Ingrese su contraseña" feedback="false" />
+                    <i class="pi" [ngClass]="mostrarContrasena ? 'pi-eye-slash' : 'pi-eye'"
+                        (click)="togglePasswordVisibility()"
+                        style="position: absolute; right: 10px; top: 35px; cursor: pointer;"></i>
+                    <div *ngIf="formulario.get('contrasenia')?.invalid && formulario.get('contrasenia')?.touched"
+                        class="error-message">
+                        <small *ngIf="formulario.get('contrasenia')?.errors?.['required']">El campo Contraseña es
+                            obligatorio.</small>
+                        <small *ngIf="formulario.get('contrasenia')?.errors?.['minlength']">La contraseña debe tener al
+                            menos 12 caracteres.</small>
+                        <small *ngIf="formulario.get('contrasenia')?.errors?.['maxlength']">La contraseña no puede tener
+                            más de 12 caracteres.</small>
+                        <small *ngIf="formulario.get('contrasenia')?.errors?.['pattern']">La contraseña debe contener al
+                            menos una letra mayúscula, una minúscula, un número y un carácter especial.</small>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <button pButton type="button" iconPos="right" label="Iniciar Sesión" icon="pi pi-sign-in" class="btn-principal" 
+                    [disabled]="isLoading" [loading]="isLoading" (click)="acceder()"></button>
+                </div>
+            </form>
+            <!--<p class="recupera-pass mt-1">
+                <a [routerLink]="['/recupera-clave']">¿Olvidó su contraseña? Hacer click aquí</a>
+            </p>-->
+            <p class="browser-recommendation mt-3">
+                Se recomienda que esta plataforma sea utilizada desde navegador
+            </p>
+            <div class="browser-icons d-flex justify-content-center mt-2">
+                <img src="assets/images/navegadores/chrome.png" class="browser-icon" title="Chrome" />
+                <img src="assets/images/navegadores/mozila.png" class="browser-icon" title="Firefox" />
+            </div>
+        </div>
+    </div>
+  
+    <div class="footer-section">
+        <div class="footer-content">
+            <p>{{NOM_OEFA}} <br>
+                Copyright © {{ today | date: 'y'}} Todos los derechos reservados</p>
+            <p class="footer-subtext">{{APP_NAME}} - {{APP_NAME_ABREVIATURA}}</p>
+        </div>
+    </div>
+  
+  </div>

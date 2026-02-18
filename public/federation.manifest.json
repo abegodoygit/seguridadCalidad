@@ -1,0 +1,12 @@
+{
+  "explotacion-informacion": "{{{FED_EXPLOTACION_INFORMACION}}}",
+
+  "gestion-efas": "{{{FED_GESTION_EFA}}}",
+
+  "problemas-ambientales": "{{{FED_PROBLEMAS_AMBIENTALES}}}",
+  "administrados-uf": "{{{FED_ADMINISTRADOS}}}",
+
+  "mantenimiento": "{{{FED_MANTENIMIENTO}}}",
+  "administrados-uf-interno": "{{{FED_ADMINISTRADOS_INTERNO}}}",
+  "reportes": "{{{FED_REPORTES}}}"
+}

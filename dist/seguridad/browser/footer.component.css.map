@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/shared/layout/footer/footer.component.scss"],
+  "sourcesContent": [".footer-content {\n    text-align: center;\n    padding: 10px;\n    font-size: 13px;\n  \n    a {\n        color: var(--primary-color);\n        text-decoration: none;\n  \n        &:hover {\n            color: #a00;\n        }\n    }\n  }"],
+  "mappings": ";AAAA,CAAA;AACI,cAAA;AACA,WAAA;AACA,aAAA;;AAEA,CALJ,eAKI;AACI,SAAA,IAAA;AACA,mBAAA;;AAEA,CATR,eASQ,CAAA;AACI,SAAA;;",
+  "names": []
+}

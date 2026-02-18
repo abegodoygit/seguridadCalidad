@@ -1,0 +1,8 @@
+variables:
+  NODE_VERSION: '20'
+  Y_VERSION: '1.22.22'
+include:
+  - project: 'oefa/plantillas/pipeline'
+    ref: 'stable'
+    file:
+     - 'pipeline.yml'

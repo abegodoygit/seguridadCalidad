@@ -1,0 +1,15 @@
+{
+  "hash": "a22670c1",
+  "configHash": "5d15c03b",
+  "lockfileHash": "94f66dd6",
+  "browserHash": "d1ba21fd",
+  "optimized": {
+    "@angular-architects/native-federation": {
+      "src": "../../../../../../node_modules/@angular-architects/native-federation/src/index.js",
+      "file": "@angular-architects_native-federation.js",
+      "fileHash": "41af7123",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

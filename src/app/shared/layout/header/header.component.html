@@ -1,0 +1,70 @@
+<p-toolbar class="main-header sticky" styleClass="mb-0 p-toolbar full-width-toolbar">
+  <div class="p-toolbar-group-left d-flex align-items-center px-3"
+    [ngClass]="{ 'py-3': !isCollapsed, 'py-2': isCollapsed }">
+    <button pButton type="button" class="p-button-rounded p-button-secondary p-button-text mr-2"
+      (click)="toggleSidebar()">
+      <i class="pi pi-bars" style="font-size: 22px"></i>
+    </button>
+
+    <div *ngIf="isCollapsed" class="header-logo ml-3" [ngClass]="{ 'py-0': !isCollapsed, 'py-1': isCollapsed }">
+      <img src="assets/images/logo-blanco.png" alt="logo" class="logo-img" />
+    </div>
+  </div>
+
+  <div class="p-toolbar-group-right d-flex align-items-center">
+
+    <div class="notification-wrapper" (click)="toggleNotifications()">
+      <i class="pi pi-bell"></i>
+      <span class="p-badge" *ngIf="unreadNotifications > 0">{{ unreadNotifications }}</span>
+    </div>
+    <div *ngIf="showNotifications" class="notifications-dropdown">
+      <div *ngIf="notifications && notifications.length > 0; else noNotifications">
+        <div class="notifications-header">
+          <span>Notificaciones</span>
+          <!--<button (click)="markAllAsRead()">Marcar como leído</button>-->
+        </div>
+        <ul class="notifications-list">
+          <li
+            *ngFor="let notification of notifications; trackBy: trackById"
+            [ngClass]="{ 'unread': !notification.read }"
+            (click)="verNotification(notification)"
+          >
+            <div class="notification-content">
+              <div class="notification-indicator">
+                <span [class]="getNotificationClass(notification.priority)"></span>
+              </div>
+              <div class="notification-text">
+                <p>Se te ha asignado un nuevo ingreso <br> {{ notification.message }}</p>
+              </div>
+            </div>
+            <div class="notification-actions">
+              <div class="button-container" *ngIf="selectedNotification === notification">
+                <button class="btn-form-principal" (click)="verDetalle(notification)">Ver detalle</button>
+                <button class="btn-form-secundario" (click)="eliminaNotificacion(notification.id)">Borrar</button>
+              </div>
+              <span class="notification-timestamp">{{ notification.timestamp | date:'short' }}</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <ng-template #noNotifications>
+        <div class="no-notifications">
+          <p>No tienes notificaciones</p>
+        </div>
+      </ng-template>
+    </div>
+    
+
+    <div class="user-info d-flex align-items-center text-right mr-3" style="color: #fff">
+      <div>
+        <p class="mb-1" style="font-size: 14px">{{usuario?.nombre}} </p>
+        <p class="mb-0" style="font-size: 12px">{{ perfil }}</p>
+      </div>
+      <p-menu #profileMenu popup appendTo="body" [model]="profileMenuItems"></p-menu>
+      <button pButton type="button" class="p-button-rounded p-button-secondary p-button-text"
+        (click)="profileMenu.toggle($event)">
+        <i class="pi pi-chevron-down ml-5" style="font-size: 16px"></i>
+      </button>
+    </div>
+  </div>
+</p-toolbar>

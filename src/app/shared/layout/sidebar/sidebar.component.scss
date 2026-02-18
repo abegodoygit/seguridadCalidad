@@ -1,0 +1,220 @@
+/* Contenedor principal del sidebar */
+.sidebar-container {
+  width: 250px;
+  transition: width 0.4s ease;
+  height: 100%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Estado colapsado del sidebar */
+.sidebar-container.collapsed {
+  width: 70px;
+  transition: width 0.4s ease;
+  overflow: hidden;
+}
+
+/* Contenedor del logo */
+.sidebar-logo-content {
+  background-color: #0056a7;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: height 0.4s ease, opacity 0.4s ease;
+  overflow: hidden;
+}
+
+/* Ajuste de tamaño del logo completo */
+.logo-img {
+  width: 120px;
+  height: auto;
+  transition: opacity 0.3s ease, width 0.3s ease;
+}
+
+/* Cuando el sidebar está colapsado, solo muestra un pequeño logo o ícono */
+.sidebar-container.collapsed .logo-img {
+  width: 0.1px;
+  opacity: 1;
+  transition: width 0.4s ease;
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+/* Estilo de los ítems del menú principal con fondo blanco */
+.menu-item-wrapper {
+  background-color: #ffffff; /* Fondo blanco constante para los menús principales */
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Estilo de los ítems del menú principal */
+.menu-item {
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s;
+  border-radius: 8px;
+}
+
+/* Alineación a la izquierda para el texto en los ítems principales */
+.menu-item span {
+  flex-grow: 1;
+  text-align: left;
+}
+
+/* Cuando el sidebar está colapsado, oculta el texto */
+.sidebar-container.collapsed .menu-item span {
+  display: none;
+}
+
+/* Centrar el ícono cuando está colapsado */
+.sidebar-container.collapsed .menu-item {
+  justify-content: center;
+}
+
+/* Efecto hover solo cambia el color del texto, fondo permanece blanco */
+.menu-item:hover {
+  color: #0056a7; /* Cambia solo el color del texto en hover */
+  background-color: #ffffff; /* Asegura que el fondo se mantenga blanco en hover */
+}
+
+/* Estilo para el ícono de cada ítem del menú */
+.menu-item i {
+  margin-right: 10px;
+  color: #0056a7; /* Icono principal en azul */
+  transition: color 0.3s;
+}
+
+.menu-item:hover i {
+  color: #0056a7; /* Asegura que el color del icono se mantenga en hover */
+}
+
+/* Submenú, inicialmente colapsado */
+.submenu {
+  list-style: none;
+  padding-left: 20px;
+  margin: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+/* Submenú abierto */
+.submenu-open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* Estilo para ítems del submenú */
+.submenu-item-wrapper {
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #333;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.submenu-item-wrapper.active-submenu {
+  background-color: #0056a7; /* Color de fondo del submenú activo */
+  color: #ffffff; /* Color de texto */
+  font-weight: bold; /* Resaltar el texto */
+  border-radius: 4px; /* Opcional: mejorar la estética */
+}
+
+.submenu-item-wrapper.active-submenu .submenu-icon {
+  color: #ffffff; /* Cambia el color del icono también */
+}
+
+/* Hover solo cambia el color del texto en el submenú */
+.submenu-item-wrapper:hover {
+  color: #0056a7; /* Cambia solo el color del texto en el submenú */
+  background-color: transparent; /* Quita el color de fondo en hover */
+}
+
+/* Flecha desplegable para submenú */
+.submenu-toggle {
+  color: #0056a7;
+  transition: transform 0.3s ease;
+}
+
+.menu-item-wrapper.active .submenu-toggle {
+  transform: rotate(180deg); /* Rota la flecha cuando está abierto */
+}
+
+/* Submenú activo (ítem principal seleccionado) */
+.active-item {
+  color: #0056a7; /* Solo cambia el color del texto en el ítem activo */
+  background-color: #ffffff; /* Asegura que el fondo se mantenga blanco */
+}
+
+/* Ajustes para evitar el espacio extra al final */
+.sidebar-container .menu-item-wrapper:last-child {
+  margin-bottom: 0;
+}
+
+.sidebar-container.collapsed .menu-item-wrapper {
+  margin-bottom: 0;
+}
+
+/* Ajuste del header al colapsar */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0056a7;
+  color: white;
+  padding: 10px 20px;
+  height: 60px;
+  transition: margin-left 0.4s ease;
+}
+
+.sidebar-container.collapsed + .header {
+  margin-left: 70px;
+}
+
+
+/* Ícono visible solo en estado colapsado */
+.submenu-collapsed-icon {
+  font-size: 14px;
+  color: #0056a7;
+  margin-left: auto; /* Alineado al extremo derecho */
+  opacity: 0.8;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Cambia de color en hover */
+.submenu-item-wrapper:hover .submenu-collapsed-icon {
+  color: #003f7f;
+  opacity: 1;
+  transform: translateX(3px); /* Efecto sutil de movimiento */
+}
+
+/* Oculta el ícono cuando el sidebar no está colapsado */
+.sidebar-container:not(.collapsed) .submenu-collapsed-icon {
+  display: none;
+}
+
+/* Clase para el menú activo */
+.active-menu .menu-item {
+  color: #0056a7;
+  font-weight: bold;
+}
+
+/* Clase para el submenú activo */
+/*.active-submenu .submenu-item {
+  color: #0056a7;
+  font-weight: bold;
+}*/

@@ -1,0 +1,2030 @@
+{
+  "name": "",
+  "shared": [
+    {
+      "packageName": "@angular/animations",
+      "outFileName": "_angular_animations.A1lGyAypMf-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/animations/fesm2022/animations.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/animations/browser",
+      "outFileName": "_angular_animations_browser.lL6aESdqZQ-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/animations/fesm2022/browser.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/common",
+      "outFileName": "_angular_common.3pF97ZFaq7-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/common/fesm2022/common.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/common/http",
+      "outFileName": "_angular_common_http.liRYJyxTSw-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/common/fesm2022/http.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/compiler",
+      "outFileName": "_angular_compiler.d3ZG9qyuX6-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/compiler/fesm2022/compiler.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/core",
+      "outFileName": "_angular_core.3rX1FYnCt3-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/core/fesm2022/core.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/core/event-dispatch-contract.min.js",
+      "outFileName": "_angular_core_event_dispatch_contract_min_js.OtTUhiT3KJ-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/core/event-dispatch-contract.min.js"
+      }
+    },
+    {
+      "packageName": "@angular/core/primitives/event-dispatch",
+      "outFileName": "_angular_core_primitives_event_dispatch.RSKtPrdyXU-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/core/fesm2022/primitives/event-dispatch.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/core/primitives/signals",
+      "outFileName": "_angular_core_primitives_signals.GG_ksDARk1-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/core/fesm2022/primitives/signals.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/core/rxjs-interop",
+      "outFileName": "_angular_core_rxjs_interop.F-6BVgLu5g-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/core/fesm2022/rxjs-interop.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/forms",
+      "outFileName": "_angular_forms.D3WObQOiS_-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/forms/fesm2022/forms.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/platform-browser",
+      "outFileName": "_angular_platform_browser.OMIyD8MO8j-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/platform-browser/animations",
+      "outFileName": "_angular_platform_browser_animations.R_mauHBS0s-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/platform-browser/fesm2022/animations.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/platform-browser/animations/async",
+      "outFileName": "_angular_platform_browser_animations_async.O5syqok9Lj-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/platform-browser/fesm2022/animations/async.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/platform-browser-dynamic",
+      "outFileName": "_angular_platform_browser_dynamic.mxLpFQmujw-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/platform-browser-dynamic/fesm2022/platform-browser-dynamic.mjs"
+      }
+    },
+    {
+      "packageName": "@angular/router",
+      "outFileName": "_angular_router.cOAnybMH2_-dev.js",
+      "requiredVersion": "^18.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "18.2.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@angular/router/fesm2022/router.mjs"
+      }
+    },
+    {
+      "packageName": "@auth0/angular-jwt",
+      "outFileName": "_auth0_angular_jwt.i6wZK2Ygb5-dev.js",
+      "requiredVersion": "^5.2.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "5.2.0",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/@auth0/angular-jwt/fesm2020/auth0-angular-jwt.mjs"
+      }
+    },
+    {
+      "packageName": "chart.js",
+      "outFileName": "chart_js.VAxN9NfiFO-dev.js",
+      "requiredVersion": "^4.4.5",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "4.4.6",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/chart.js/dist/chart.js"
+      }
+    },
+    {
+      "packageName": "primeng",
+      "outFileName": "primeng.YY37U-hNiR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/accordion",
+      "outFileName": "primeng_accordion.ggrhWBTA_x-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-accordion.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/animateonscroll",
+      "outFileName": "primeng_animateonscroll.fVt2Zl2KSC-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-animateonscroll.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/animate",
+      "outFileName": "primeng_animate.meEfQR2BFd-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-animate.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/api",
+      "outFileName": "primeng_api.4LZDS1UGVL-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-api.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/autofocus",
+      "outFileName": "primeng_autofocus.Rd_DgejlEA-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-autofocus.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/autocomplete",
+      "outFileName": "primeng_autocomplete.2zu6rcZ5SR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-autocomplete.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/avatar",
+      "outFileName": "primeng_avatar.IziaCKuNXW-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-avatar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/badge",
+      "outFileName": "primeng_badge.OvbkrvzQxF-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-badge.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/avatargroup",
+      "outFileName": "primeng_avatargroup.4Jfv-R1AvO-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-avatargroup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/baseicon",
+      "outFileName": "primeng_baseicon.T6n5fW8JTj-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-baseicon.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/blockui",
+      "outFileName": "primeng_blockui.IwWevvPpsl-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-blockui.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/breadcrumb",
+      "outFileName": "primeng_breadcrumb.zs-S5xgEJ0-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-breadcrumb.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/button",
+      "outFileName": "primeng_button.v4pHS6SxIp-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-button.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/buttongroup",
+      "outFileName": "primeng_buttongroup.hwVcY2P2ax-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-buttongroup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/calendar",
+      "outFileName": "primeng_calendar.Kbxt_SDNzU-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-calendar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/card",
+      "outFileName": "primeng_card.rtbRxD5iDJ-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-card.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/carousel",
+      "outFileName": "primeng_carousel.lXnuChuQvW-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-carousel.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/cascadeselect",
+      "outFileName": "primeng_cascadeselect.nopZkJvVDD-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-cascadeselect.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/chart",
+      "outFileName": "primeng_chart.UjBoGoPX4O-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-chart.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/checkbox",
+      "outFileName": "primeng_checkbox.I634vePKlr-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-checkbox.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/chip",
+      "outFileName": "primeng_chip.Y62uGYAUxe-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-chip.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/chips",
+      "outFileName": "primeng_chips.7ToLJrSEmC-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-chips.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/colorpicker",
+      "outFileName": "primeng_colorpicker.AspHcpcGgM-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-colorpicker.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/confirmpopup",
+      "outFileName": "primeng_confirmpopup.bzHEbwXDNq-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-confirmpopup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/confirmdialog",
+      "outFileName": "primeng_confirmdialog.MoZP_bnMaL-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-confirmdialog.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/contextmenu",
+      "outFileName": "primeng_contextmenu.NZnbz92auh-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-contextmenu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/defer",
+      "outFileName": "primeng_defer.pfE9KSOa02-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-defer.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dialog",
+      "outFileName": "primeng_dialog.GV-wX1OrvC-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dialog.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dataview",
+      "outFileName": "primeng_dataview.viFZrTmzsh-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dataview.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/divider",
+      "outFileName": "primeng_divider.0Z2zahcq4T-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-divider.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dock",
+      "outFileName": "primeng_dock.HrqXclcSsL-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dock.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dom",
+      "outFileName": "primeng_dom.419MT8oe_q-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dom.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dropdown",
+      "outFileName": "primeng_dropdown.aOXhqQs_5_-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dropdown.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dynamicdialog",
+      "outFileName": "primeng_dynamicdialog.OgdvTBJICX-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dynamicdialog.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/dragdrop",
+      "outFileName": "primeng_dragdrop.I3J64c0m8r-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-dragdrop.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/editor",
+      "outFileName": "primeng_editor.vLJWR3QjUV-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-editor.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/fieldset",
+      "outFileName": "primeng_fieldset.T-pfUoZK7t-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-fieldset.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/fileupload",
+      "outFileName": "primeng_fileupload._YEJ6eo1Ax-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-fileupload.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/focustrap",
+      "outFileName": "primeng_focustrap.43W5J4oF-3-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-focustrap.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/floatlabel",
+      "outFileName": "primeng_floatlabel.QfGKNUeVS6-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-floatlabel.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/iconfield",
+      "outFileName": "primeng_iconfield.HVwiCLOt-h-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-iconfield.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/galleria",
+      "outFileName": "primeng_galleria.qigJXI8Dub-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-galleria.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/image",
+      "outFileName": "primeng_image.o1jfBFHcV3-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-image.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inplace",
+      "outFileName": "primeng_inplace.t175s1QD2S-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inplace.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputgroup",
+      "outFileName": "primeng_inputgroup.78SjkGm8f9-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputgroup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputgroupaddon",
+      "outFileName": "primeng_inputgroupaddon.WKoZXZZvlJ-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputgroupaddon.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputicon",
+      "outFileName": "primeng_inputicon.gozvZVoIo_-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputicon.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputmask",
+      "outFileName": "primeng_inputmask.SG2SkUG7lD-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputmask.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputnumber",
+      "outFileName": "primeng_inputnumber.zMNFnhLIzm-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputnumber.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputotp",
+      "outFileName": "primeng_inputotp.8mQb43CQ-0-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputotp.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputtext",
+      "outFileName": "primeng_inputtext.NISFLawTt2-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputtext.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputswitch",
+      "outFileName": "primeng_inputswitch.qBeRW5lFny-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputswitch.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/inputtextarea",
+      "outFileName": "primeng_inputtextarea.ax28rI5EWC-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-inputtextarea.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/knob",
+      "outFileName": "primeng_knob.kHWgKjDFOt-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-knob.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/keyfilter",
+      "outFileName": "primeng_keyfilter.JAKG1nQdcP-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-keyfilter.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/listbox",
+      "outFileName": "primeng_listbox.BDmz0fh0oa-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-listbox.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/megamenu",
+      "outFileName": "primeng_megamenu.Ly50Lxi5FH-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-megamenu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/menu",
+      "outFileName": "primeng_menu.eb6z6rKrCv-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-menu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/menubar",
+      "outFileName": "primeng_menubar.3sRPfcU_JV-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-menubar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/message",
+      "outFileName": "primeng_message.GLvaH2lHtn-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-message.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/messages",
+      "outFileName": "primeng_messages.K72fAqgW9J-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-messages.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/metergroup",
+      "outFileName": "primeng_metergroup.ddKVeTVqEt-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-metergroup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/multiselect",
+      "outFileName": "primeng_multiselect.nfKmsCwGa6-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-multiselect.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/overlay",
+      "outFileName": "primeng_overlay.jcZAHHlykq-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-overlay.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/organizationchart",
+      "outFileName": "primeng_organizationchart.oyEyVuVKqm-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-organizationchart.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/paginator",
+      "outFileName": "primeng_paginator.GURGqMX8F--dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-paginator.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/overlaypanel",
+      "outFileName": "primeng_overlaypanel.x3CGgxckwe-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-overlaypanel.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/panel",
+      "outFileName": "primeng_panel.eHgeNMYEfF-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-panel.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/panelmenu",
+      "outFileName": "primeng_panelmenu.gGvJMnMDTc-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-panelmenu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/password",
+      "outFileName": "primeng_password.HibWGTFXhV-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-password.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/progressbar",
+      "outFileName": "primeng_progressbar.tuNzKrImlO-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-progressbar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/progressspinner",
+      "outFileName": "primeng_progressspinner.lurmsRTvCZ-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-progressspinner.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/radiobutton",
+      "outFileName": "primeng_radiobutton.2vTDCWjTtv-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-radiobutton.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/rating",
+      "outFileName": "primeng_rating.SQaqeLwkoV-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-rating.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/ripple",
+      "outFileName": "primeng_ripple.4uWpmGWb_S-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-ripple.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/scroller",
+      "outFileName": "primeng_scroller.rlnwU1u2m0-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-scroller.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/scrollpanel",
+      "outFileName": "primeng_scrollpanel.rnEUhVqO5T-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-scrollpanel.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/sidebar",
+      "outFileName": "primeng_sidebar.L8-Q5dtI_o-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-sidebar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/scrolltop",
+      "outFileName": "primeng_scrolltop.c0uCPiG7uP-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-scrolltop.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/selectbutton",
+      "outFileName": "primeng_selectbutton.HbgrJ5E6Kw-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-selectbutton.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/skeleton",
+      "outFileName": "primeng_skeleton._xoSqo2SKy-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-skeleton.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/slidemenu",
+      "outFileName": "primeng_slidemenu.dyNhc-4QT5-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-slidemenu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/slider",
+      "outFileName": "primeng_slider.KIsdlk5XwQ-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-slider.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/speeddial",
+      "outFileName": "primeng_speeddial.o1Kyjm4SWW-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-speeddial.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/splitbutton",
+      "outFileName": "primeng_splitbutton.0JroCuiAKP-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-splitbutton.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/spinner",
+      "outFileName": "primeng_spinner.kXw_nl-wnQ-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-spinner.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/splitter",
+      "outFileName": "primeng_splitter.OVgtSRzNJh-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-splitter.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/stepper",
+      "outFileName": "primeng_stepper.214KQzhrdj-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-stepper.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/steps",
+      "outFileName": "primeng_steps.6nCmetMpHl-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-steps.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/styleclass",
+      "outFileName": "primeng_styleclass.XiHUXoMcT0-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-styleclass.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/table",
+      "outFileName": "primeng_table.-4gHeY522V-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-table.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tabmenu",
+      "outFileName": "primeng_tabmenu.9SqPm5g6bq-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tabmenu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/terminal",
+      "outFileName": "primeng_terminal.OqWwtrx5x_-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-terminal.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tag",
+      "outFileName": "primeng_tag.TlFsmxonDv-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tag.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tabview",
+      "outFileName": "primeng_tabview.0BnJY2gfWv-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tabview.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tieredmenu",
+      "outFileName": "primeng_tieredmenu.Ms6fa1wzdU-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tieredmenu.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/timeline",
+      "outFileName": "primeng_timeline.yuYG_GXUS0-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-timeline.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/togglebutton",
+      "outFileName": "primeng_togglebutton.ltHEUgTobU-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-togglebutton.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/toast",
+      "outFileName": "primeng_toast.UjQireK4RA-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-toast.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tooltip",
+      "outFileName": "primeng_tooltip.7eMk3s6Acw-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tooltip.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/toolbar",
+      "outFileName": "primeng_toolbar.RbmyenRfd9-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-toolbar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tree",
+      "outFileName": "primeng_tree.AzmlvdgJ17-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tree.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/treeselect",
+      "outFileName": "primeng_treeselect.UDWKPDVQel-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-treeselect.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/treetable",
+      "outFileName": "primeng_treetable.3LUyDs1eB7-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-treetable.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/ts-helpers",
+      "outFileName": "primeng_ts_helpers.Gg_h_M0PGi-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-ts-helpers.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/tristatecheckbox",
+      "outFileName": "primeng_tristatecheckbox.hfwFnmbhuh-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-tristatecheckbox.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/virtualscroller",
+      "outFileName": "primeng_virtualscroller.UeuFxKKYGc-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-virtualscroller.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/utils",
+      "outFileName": "primeng_utils.Lf-w7_aRIE-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-utils.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angledoubleleft",
+      "outFileName": "primeng_icons_angledoubleleft.sVFnf7Wcq--dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angledoubleleft.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angledoubleright",
+      "outFileName": "primeng_icons_angledoubleright.yfi0Vp5oCc-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angledoubleright.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angledoubleup",
+      "outFileName": "primeng_icons_angledoubleup.dnqC9AaxVR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angledoubleup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angledoubledown",
+      "outFileName": "primeng_icons_angledoubledown.6BJKEJJ4uB-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angledoubledown.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angleleft",
+      "outFileName": "primeng_icons_angleleft.FrcMifE0pS-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angleleft.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angleup",
+      "outFileName": "primeng_icons_angleup.cLbrnypIby-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angleup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angleright",
+      "outFileName": "primeng_icons_angleright.30uaWFpPam-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angleright.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/angledown",
+      "outFileName": "primeng_icons_angledown.6GW57O2YLC-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-angledown.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/arrowdownright",
+      "outFileName": "primeng_icons_arrowdownright.88bFds5mw_-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-arrowdownright.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/arrowdownleft",
+      "outFileName": "primeng_icons_arrowdownleft.mWvJTrOQXL-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-arrowdownleft.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/arrowdown",
+      "outFileName": "primeng_icons_arrowdown.TPXBpslCZi-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-arrowdown.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/arrowleft",
+      "outFileName": "primeng_icons_arrowleft.U8RWpD0go_-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-arrowleft.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/arrowright",
+      "outFileName": "primeng_icons_arrowright.SGUFLLnCpR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-arrowright.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/arrowup",
+      "outFileName": "primeng_icons_arrowup.84QUdPBqNH-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-arrowup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/ban",
+      "outFileName": "primeng_icons_ban.I3kjJ_p9DS-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-ban.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/bars",
+      "outFileName": "primeng_icons_bars.eXBVF-Lv1t-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-bars.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/blank",
+      "outFileName": "primeng_icons_blank.GQaIy1d9CA-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-blank.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/caretright",
+      "outFileName": "primeng_icons_caretright.UxCLd4QNgZ-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-caretright.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/calendar",
+      "outFileName": "primeng_icons_calendar.BVlu6eZfic-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-calendar.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/caretleft",
+      "outFileName": "primeng_icons_caretleft.Mi0QLyrcGY-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-caretleft.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/chevrondown",
+      "outFileName": "primeng_icons_chevrondown.tdomFUGVpB-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-chevrondown.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/chevronleft",
+      "outFileName": "primeng_icons_chevronleft.z_oYYRI-UR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-chevronleft.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/check",
+      "outFileName": "primeng_icons_check.lJOi3I4hNt-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-check.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/chevronright",
+      "outFileName": "primeng_icons_chevronright.GDk5d3lWqR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-chevronright.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/exclamationtriangle",
+      "outFileName": "primeng_icons_exclamationtriangle.6_dODIcZnB-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-exclamationtriangle.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/eye",
+      "outFileName": "primeng_icons_eye.Iv91XBm8wv-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-eye.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/chevronup",
+      "outFileName": "primeng_icons_chevronup.bBO5WKFMU5-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-chevronup.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/home",
+      "outFileName": "primeng_icons_home.jR9ecxcs4x-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-home.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/eyeslash",
+      "outFileName": "primeng_icons_eyeslash.xYRZKhvfiR-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-eyeslash.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/filter",
+      "outFileName": "primeng_icons_filter.Sn2lgCoAxd-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-filter.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/filterslash",
+      "outFileName": "primeng_icons_filterslash.EL1X3Aci5K-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-filterslash.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/infocircle",
+      "outFileName": "primeng_icons_infocircle.uDhhfIz3m8-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-infocircle.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/pencil",
+      "outFileName": "primeng_icons_pencil.oupWSzYds3-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-pencil.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/plus",
+      "outFileName": "primeng_icons_plus.ZK9utIjXJP-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-plus.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/minus",
+      "outFileName": "primeng_icons_minus.hbbJDEb6dF-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-minus.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/refresh",
+      "outFileName": "primeng_icons_refresh.PI1eU3GBS7-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-refresh.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/searchplus",
+      "outFileName": "primeng_icons_searchplus.c7vXSFAZ4e-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-searchplus.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/searchminus",
+      "outFileName": "primeng_icons_searchminus.YJpqnbPGFO-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-searchminus.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/search",
+      "outFileName": "primeng_icons_search.usYxj3DxX6-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-search.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/sortamountdown",
+      "outFileName": "primeng_icons_sortamountdown.laauAalmNY-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-sortamountdown.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/sortalt",
+      "outFileName": "primeng_icons_sortalt.6CFpCOrDk9-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-sortalt.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/spinner",
+      "outFileName": "primeng_icons_spinner.f0qnfZOGFL-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-spinner.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/sortamountupalt",
+      "outFileName": "primeng_icons_sortamountupalt.sfxfe7FE_5-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-sortamountupalt.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/thlarge",
+      "outFileName": "primeng_icons_thlarge.satHAxza6Q-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-thlarge.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/star",
+      "outFileName": "primeng_icons_star.e6rjHzda6t-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-star.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/starfill",
+      "outFileName": "primeng_icons_starfill.dHNPGu9aw7-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-starfill.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/times",
+      "outFileName": "primeng_icons_times.dRXnPaGSgx-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-times.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/timescircle",
+      "outFileName": "primeng_icons_timescircle.sRQ9qyzTug-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-timescircle.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/trash",
+      "outFileName": "primeng_icons_trash.ucJkQZizIK-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-trash.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/upload",
+      "outFileName": "primeng_icons_upload.FMehThLklq-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-upload.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/windowmaximize",
+      "outFileName": "primeng_icons_windowmaximize.4laqH-aXuN-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-windowmaximize.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/undo",
+      "outFileName": "primeng_icons_undo.m9nxhzleiN-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-undo.mjs"
+      }
+    },
+    {
+      "packageName": "primeng/icons/windowminimize",
+      "outFileName": "primeng_icons_windowminimize.6IXwv4u_pz-dev.js",
+      "requiredVersion": "^17.18.11",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "17.18.12",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/primeng/fesm2022/primeng-icons-windowminimize.mjs"
+      }
+    },
+    {
+      "packageName": "rxjs",
+      "outFileName": "rxjs.DFckIWHyZ7-dev.js",
+      "requiredVersion": "~7.8.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "7.8.1",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/rxjs/dist/esm5/index.js"
+      }
+    },
+    {
+      "packageName": "rxjs/operators",
+      "outFileName": "rxjs_operators.drZvcH47gl-dev.js",
+      "requiredVersion": "~7.8.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "7.8.1",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/rxjs/dist/esm5/operators/index.js"
+      }
+    },
+    {
+      "packageName": "sweetalert2",
+      "outFileName": "sweetalert2.eLS5OdgUUk-dev.js",
+      "requiredVersion": "^11.14.4",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "11.14.5",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/sweetalert2/dist/sweetalert2.esm.all.js"
+      }
+    },
+    {
+      "packageName": "tslib",
+      "outFileName": "tslib.iD8-68iCu0-dev.js",
+      "requiredVersion": "^2.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "2.8.1",
+      "dev": {
+        "entryPoint": "C:/Users/AbeG/Desktop/OEFA-2026/Seguridad-calidad-front/seguridad-calidad/node_modules/tslib/tslib.es6.mjs"
+      }
+    }
+  ],
+  "exposes": []
+}

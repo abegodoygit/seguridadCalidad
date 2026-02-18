@@ -1,0 +1,33 @@
+<div class="layout-wrapper">
+    <!-- Sidebar -->
+    <div class="sidebar-wrapper"  [ngClass]="{'collapsed': isSidebarCollapsed}">
+      <app-sidebar [isCollapsed]="isSidebarCollapsed"></app-sidebar>
+    </div>
+  
+    <!-- Main content -->
+    <div class="main-wrapper" [ngClass]="{'collapsed': isSidebarCollapsed}">
+      <!-- Header -->
+      <app-header (sidebarToggle)="toggleSidebar()"></app-header>
+      
+      <!--<div class="breadcsection">
+        <p-breadcrumb [model]="breadcrumbItems" [home]="homeItem" class="breadcsection-breadcrumb"></p-breadcrumb>
+        <h1 class="breadcsection-title">Inicio</h1>
+        <div class="breadcsection-description">Descripción de la página</div>
+      </div>-->
+      <div class="breadcsection">
+        <p-breadcrumb [model]="breadcrumbItems" [home]="homeItem" class="breadcsection-breadcrumb"></p-breadcrumb>
+        <h1 class="breadcsection-title">{{ title }}</h1>
+        <!--<div class="breadcsection-description">{{ description }}</div>-->
+      </div>
+  
+      <!-- Main content -->
+      <div class="main-content">
+        <router-outlet></router-outlet>
+      </div>
+  
+      <!-- Footer -->
+      <app-footer></app-footer>
+    </div>
+    
+  </div> 
+   

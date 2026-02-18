@@ -1,0 +1,57 @@
+.layout-wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .sidebar-wrapper {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 0;
+    width: 250px;
+    min-width: 250px;
+    transition: width 0.4s ease;
+  
+    box-shadow: 10px 0 20px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+  }
+  
+  /* Sidebar colapsado */
+  .sidebar-wrapper.collapsed {
+    width: 11px;
+    min-width: 11px;
+    transition: width 0.4s ease;
+    border-left: 1px solid #0056a7;
+  
+    box-shadow: 70px 0 25px rgba(0, 0, 0, 0.2);
+  
+  }
+  
+  .main-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.4s ease; /* Transición para el desplazamiento del contenido */
+  }
+  
+  /* Ajustar margen izquierdo cuando el sidebar esté colapsado */
+  .main-wrapper.collapsed {
+    margin-left: 60px;
+  }
+  
+  .main-content {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+    background-color: #f4f4f9;
+  }
+  
+  app-footer {
+    position: relative;
+    background-color: #fff;
+    color: #000;
+    text-align: center;
+    padding: 10px;
+  }
+  
